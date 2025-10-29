@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clima - Santa Luz (PI)</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    color: #333;
+    padding: 20px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    background: #fff;
+  }
+  th, td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: center;
+  }
+  th {
+    background-color: #00897b;
+    color: white;
+  }
+  .barcode {
+    font-family: monospace;
+    color: #00897b;
+    letter-spacing: 2px;
+  }
+  caption {
+    caption-side: top;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <caption>Clima e Temperaturas - Santa Luz (PI)</caption>
+  <tr>
+    <th>Dia</th>
+    <th>Máx (°C)</th>
+    <th>Mín (°C)</th>
+    <th>Clima</th>
+    <th>Código de Barras</th>
+  </tr>
+  <tr>
+    <td>Hoje</td>
+    <td>37</td>
+    <td>26</td>
+    <td>Dia claro / seco</td>
+    <td class="barcode">|||||||||||||||||||||||</td>
+  </tr>
+  <tr>
+    <td>Amanhã</td>
+    <td>38</td>
+    <td>26</td>
+    <td>Sol forte</td>
+    <td class="barcode">||||||||||||||||||||||||</td>
+  </tr>
+  <tr>
+    <td>Depois</td>
+    <td>39</td>
+    <td>25</td>
+    <td>Sol intenso</td>
+    <td class="barcode">||||||||||||||||||||||||||</td>
+  </tr>
+  <tr>
+    <td>Média anual</td>
+    <td>36–38</td>
+    <td>22</td>
+    <td>Semiárido quente</td>
+    <td class="barcode">||||||||||||||||||||||||||||</td>
+  </tr>
+</table>
+
+</body>
+</html>
